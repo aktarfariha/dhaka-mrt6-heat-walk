@@ -1,0 +1,11 @@
+earthengine-api
+osmnx
+geopandas
+rasterio
+contextily
+matplotlib
+numpy
+pandas
+scipy
+networkx
+requests

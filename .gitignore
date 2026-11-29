@@ -1,0 +1,8 @@
+# large rasters downloaded from Earth Engine (recreated by the notebook)
+*.tif
+*.zip
+# your filled-in field sheet (may contain personal notes)
+field_measurements.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
